@@ -1,0 +1,11 @@
+url,target
+https://google.com,0
+https://wikipedia.org,0
+https://microsoft.com,0
+https://example.com,0
+http://login-verify-account.example,1
+http://secure-update-password.example,1
+http://free-prize-claim.example,1
+http://account-confirmation.example,1
+http://bank-login-alert.example,1
+http://verify-wallet.example,1
